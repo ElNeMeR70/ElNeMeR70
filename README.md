@@ -230,24 +230,24 @@ What seemed unimaginable to traditional publishing houses became a verified engi
 
 ---
 
-## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,520+ أداة مستقلة | Global Open-Source Leadership (7,521+ Repositories)
+## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,570+ أداة مستقلة | Global Open-Source Leadership (7,573+ Repositories)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C521%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,521+ Public Repos"/>
-  <img src="https://img.shields.io/badge/Mega--Suites-9%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="9 Mega-Suites"/>
+  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C573%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,573+ Public Repos"/>
+  <img src="https://img.shields.io/badge/Mega--Suites-10%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="10 Mega-Suites"/>
   <img src="https://img.shields.io/badge/Polyglot%20Languages-10%20Core%20Languages-10B981?style=for-the-badge" alt="10 Polyglot Languages"/>
-  <img src="https://img.shields.io/badge/Total%20PRs-85%2B%20Contributions-4F46E5?style=for-the-badge&logo=gitpullrequest&logoColor=white" alt="85+ Total PRs"/>
+  <img src="https://img.shields.io/badge/Total%20PRs-90%2B%20Contributions-4F46E5?style=for-the-badge&logo=gitpullrequest&logoColor=white" alt="90+ Total PRs"/>
   <img src="https://img.shields.io/badge/Merged%20%26%20Co--Authored-18%20on%20Main-059669?style=for-the-badge&logo=checkmarx&logoColor=white" alt="18 Merged on Main"/>
-  <img src="https://img.shields.io/badge/Greptile%20Confidence-5%2F5%20Streak-F59E0B?style=for-the-badge" alt="Greptile 5/5 Streak"/>
+  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-tools.elnemer--ai.com%2Fdev-0EA5E9?style=for-the-badge" alt="Live DevTools Studio"/></a>
 </p>
 
 > **🇸🇦 بالعربية:**  
-> يُعد هذا الحساب من أضخم المنظومات الهندسية مفتوحة المصدر التي يمتلكها مطور فردي على مستوى العالم، بأكثر من **7,521 مستودعاً عاماً حياً** تغطي 9 حزم تخصصية كبرى تم تصميمها وبناؤها واختبارها بـ 10 لغات برمجية أساسية (`Python`, `Rust`, `Go`, `TypeScript`, `C++`, `C#`, `Java`, `PHP`, `Dart`, `Bash`)، إلى جانب المساهمة الفعالة واعتماد **18 مساهمة مدمجة رسمياً على فروع `main`** في أضخم مشاريع العالم مفتوحة المصدر.
+> يُعد هذا الحساب من أضخم المنظومات الهندسية مفتوحة المصدر التي يمتلكها مطور فردي على مستوى العالم، بأكثر من **7,573 مستودعاً عاماً حياً** تغطي 10 حزم تخصصية كبرى تم تصميمها وبناؤها واختبارها بـ 10 لغات برمجية أساسية (`Python`, `Rust`, `Go`, `TypeScript`, `C++`, `C#`, `Java`, `PHP`, `Dart`, `Bash`)، إلى جانب المساهمة الفعالة واعتماد **18 مساهمة مدمجة رسمياً على فروع `main`** في أضخم مشاريع العالم مفتوحة المصدر.
 >
 > **🇬🇧 In English:**  
-> One of the world’s largest individual open-source engineering ecosystems, hosting **7,521+ live standalone public repositories** across 9 specialized mega-suites implemented and verified in 10 polyglot languages, alongside **18 merged &amp; co-authored architectural contributions** landed on `main` across multi-million-star global projects.
+> One of the world’s largest individual open-source engineering ecosystems, hosting **7,573+ live standalone public repositories** across 10 specialized mega-suites implemented and verified in 10 polyglot languages, alongside **18 merged &amp; co-authored architectural contributions** landed on `main` across multi-million-star global projects.
 
-### 📦 حزم الأدوات السيادية المستقلة (7,260+ Standalone Tools across 9 Mega-Suites)
+### 📦 حزم الأدوات السيادية المستقلة (7,310+ Standalone Tools across 10 Mega-Suites)
 
 <table width="100%" align="center">
   <thead>
@@ -320,7 +320,14 @@ What seemed unimaginable to traditional publishing houses became a verified engi
       <td><b><code>devtools-elite-50</code></b></td>
       <td align="center"><b>57</b></td>
       <td><code>Python</code> <code>Node.js / ESM</code> <code>TypeScript</code></td>
-      <td>Zero-Dependency Developer CLI Tools: Pydantic/Zod Codegen, JWT/DotEnv/Dockerfile/SQL/K8s Linters, AST Dead-Code, UUIDv7/ULID, Rate Limiters &amp; Circuit Breakers</td>
+      <td>Zero-Dependency Developer CLI Tools + Unified <code>elnemer-devtools</code> SDK: Pydantic/Zod Codegen, JWT/DotEnv/Dockerfile/SQL/K8s Linters, AST Dead-Code &amp; LLM Cost Guard</td>
+      <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b><code>devtools-gorust-50</code></b></td>
+      <td align="center"><b>50</b></td>
+      <td><code>Go 1.22</code> <code>Rust 2021</code></td>
+      <td>High-Performance Systems &amp; DevOps CLIs: Concurrent Port Scanner, Merkle File Hasher, Tail-Latency Bench, Log Anomaly Detector, Lock-Free Rate Limiter &amp; GraphQL Shield</td>
       <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
     </tr>
   </tbody>
