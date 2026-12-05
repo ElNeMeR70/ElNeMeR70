@@ -230,15 +230,14 @@ What seemed unimaginable to traditional publishing houses became a verified engi
 
 ---
 
-## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,570+ أداة مستقلة | Global Open-Source Leadership (7,573+ Repositories)
+## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,580+ أداة مستقلة | Global Open-Source Leadership (7,580+ Repositories)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C573%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,573+ Public Repos"/>
-  <img src="https://img.shields.io/badge/Mega--Suites-10%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="10 Mega-Suites"/>
+  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C580%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,580+ Public Repos"/>
+  <img src="https://img.shields.io/badge/Mega--Suites-11%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="11 Mega-Suites"/>
   <img src="https://img.shields.io/badge/Polyglot%20Languages-10%20Core%20Languages-10B981?style=for-the-badge" alt="10 Polyglot Languages"/>
-  <img src="https://img.shields.io/badge/Total%20PRs-90%2B%20Contributions-4F46E5?style=for-the-badge&logo=gitpullrequest&logoColor=white" alt="90+ Total PRs"/>
-  <img src="https://img.shields.io/badge/Merged%20%26%20Co--Authored-18%20on%20Main-059669?style=for-the-badge&logo=checkmarx&logoColor=white" alt="18 Merged on Main"/>
-  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-tools.elnemer--ai.com%2Fdev-0EA5E9?style=for-the-badge" alt="Live DevTools Studio"/></a>
+  <a href="https://github.com/ElNeMeR70/elnemer-vscode-devtools/releases"><img src="https://img.shields.io/badge/VS%20Code%20Extension-v1.0.0%20(.vsix)-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Extension"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-60%20Browser%20Tools-0EA5E9?style=for-the-badge" alt="60 Live DevTools Studio"/></a>
 </p>
 
 > **🇸🇦 بالعربية:**  
@@ -329,6 +328,13 @@ What seemed unimaginable to traditional publishing houses became a verified engi
       <td><code>Go 1.22</code> <code>Rust 2021</code></td>
       <td>High-Performance Systems &amp; DevOps CLIs: Concurrent Port Scanner, Merkle File Hasher, Tail-Latency Bench, Log Anomaly Detector, Lock-Free Rate Limiter &amp; GraphQL Shield</td>
       <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b><code>github-actions-ide</code></b></td>
+      <td align="center"><b>7</b></td>
+      <td><code>GitHub Actions</code> <code>VS Code (.vsix)</code> <code>WebCrypto</code></td>
+      <td>5 Official <code>v1.0.0</code> Composite Actions (<code>secret-guard</code>, <code>dockerfile-audit</code>, <code>openapi-lint</code>, <code>sql-migration-guard</code>, <code>bundle-budget</code>) + VS Code Extension + 60-Tool Live Studio</td>
+      <td align="center"><img src="https://img.shields.io/badge/v1.0.0-Released-success?style=flat-square"/></td>
     </tr>
   </tbody>
 </table>
