@@ -230,16 +230,16 @@ What seemed unimaginable to traditional publishing houses became a verified engi
 
 ---
 
-## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,650+ أداة مستقلة | Global Open-Source Leadership (7,650+ Repositories)
+## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,700+ أداة مستقلة | Global Open-Source Leadership (7,700+ Repositories)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C650%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,650+ Public Repos"/>
-  <img src="https://img.shields.io/badge/Mega--Suites-13%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="13 Mega-Suites"/>
+  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C700%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,700+ Public Repos"/>
+  <img src="https://img.shields.io/badge/Mega--Suites-14%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="14 Mega-Suites"/>
   <img src="https://img.shields.io/badge/Polyglot%20Languages-10%20Core%20Languages-10B981?style=for-the-badge" alt="10 Polyglot Languages"/>
   <a href="https://github.com/ElNeMeR70/elnemer-vscode-devtools/releases"><img src="https://img.shields.io/badge/VS%20Code%20Extension-v1.0.0%20(.vsix)-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Extension"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-150%20Browser%20Tools-0EA5E9?style=for-the-badge" alt="150 Live DevTools Studio"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/mcp-builder.php"><img src="https://img.shields.io/badge/Visual%20MCP%20Studio-AI%20Agents-D97706?style=for-the-badge" alt="Visual MCP Studio"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/readme-studio.php"><img src="https://img.shields.io/badge/GitHub%20Profile%20Studio-SVG%20Architect-059669?style=for-the-badge" alt="GitHub Profile Studio"/></a>
+  <a href="https://github.com/ElNeMeR70/elnemer-chrome-devtools/releases"><img src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-EA4335?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-200%20Browser%20Tools-0EA5E9?style=for-the-badge" alt="200 Live DevTools Studio"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/api-lab.php"><img src="https://img.shields.io/badge/Polyglot%20API%20Lab-7%20Languages-F59E0B?style=for-the-badge" alt="Polyglot API Lab"/></a>
 </p>
 
 > **🇸🇦 بالعربية:**  
@@ -333,10 +333,10 @@ What seemed unimaginable to traditional publishing houses became a verified engi
     </tr>
     <tr>
       <td><b><code>github-actions-ide</code></b></td>
-      <td align="center"><b>9</b></td>
-      <td><code>GitHub Actions</code> <code>VS Code (.vsix)</code> <code>WebCrypto</code></td>
-      <td>5 Official <code>v1.0.0</code> Composite Actions + VS Code Extension + <code>elnemer-mcp-starter-kit</code> + <code>elnemer-readme-architect</code> + 150-Tool Live Browser Workbench (<code>v4.0.0</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/v4.0.0-Released-success?style=flat-square"/></td>
+      <td align="center"><b>10</b></td>
+      <td><code>GitHub Actions</code> <code>VS Code (.vsix)</code> <code>Chrome MV3</code></td>
+      <td>5 Official <code>v1.0.0</code> Composite Actions + VS Code Extension + Chrome Manifest V3 Sidepanel + <code>elnemer-mcp-starter-kit</code> + <code>elnemer-readme-architect</code> + 200-Tool Live Studio (<code>v5.0.0</code>)</td>
+      <td align="center"><img src="https://img.shields.io/badge/v5.0.0-Released-success?style=flat-square"/></td>
     </tr>
     <tr>
       <td><b><code>mobile-edge-30</code></b></td>
@@ -350,6 +350,13 @@ What seemed unimaginable to traditional publishing houses became a verified engi
       <td align="center"><b>40</b></td>
       <td><code>Python 3.12</code> <code>TypeScript ESM</code> <code>SQLite FTS5</code></td>
       <td>Autonomous AI Agent, MCP Protocol &amp; RAG Primitives: Okapi BM25 + RRF Ranker, KV-Cache Prefix Linter, Prompt-Injection Firewall, Pass@k Evaluator, FTS5 Memory &amp; Unified <code>elnemer-dev v2.0.0</code> (52 Tools)</td>
+      <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b><code>cyber-fintech-50</code></b></td>
+      <td align="center"><b>50</b></td>
+      <td><code>Python 3.12</code> <code>TypeScript ESM</code> <code>WebCrypto</code></td>
+      <td>DevSecOps, Cryptography &amp; FinTech Modules: SARIF 2.1.0 &amp; CycloneDX SBOM Builders, CVSS v3.1 Scorer, Double-Entry Minor-Unit Ledger, IBAN/Luhn, HKDF/TOTP &amp; AES-256-GCM</td>
       <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
     </tr>
   </tbody>
