@@ -230,14 +230,15 @@ What seemed unimaginable to traditional publishing houses became a verified engi
 
 ---
 
-## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,610+ أداة مستقلة | Global Open-Source Leadership (7,610+ Repositories)
+## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,650+ أداة مستقلة | Global Open-Source Leadership (7,650+ Repositories)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C610%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,610+ Public Repos"/>
-  <img src="https://img.shields.io/badge/Mega--Suites-12%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="12 Mega-Suites"/>
+  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C650%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,650+ Public Repos"/>
+  <img src="https://img.shields.io/badge/Mega--Suites-13%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="13 Mega-Suites"/>
   <img src="https://img.shields.io/badge/Polyglot%20Languages-10%20Core%20Languages-10B981?style=for-the-badge" alt="10 Polyglot Languages"/>
   <a href="https://github.com/ElNeMeR70/elnemer-vscode-devtools/releases"><img src="https://img.shields.io/badge/VS%20Code%20Extension-v1.0.0%20(.vsix)-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Extension"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-100%20Browser%20Tools-0EA5E9?style=for-the-badge" alt="100 Live DevTools Studio"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-150%20Browser%20Tools-0EA5E9?style=for-the-badge" alt="150 Live DevTools Studio"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/mcp-builder.php"><img src="https://img.shields.io/badge/Visual%20MCP%20Studio-AI%20Agents-D97706?style=for-the-badge" alt="Visual MCP Studio"/></a>
   <a href="https://tools.elnemer-ai.com/dev/readme-studio.php"><img src="https://img.shields.io/badge/GitHub%20Profile%20Studio-SVG%20Architect-059669?style=for-the-badge" alt="GitHub Profile Studio"/></a>
 </p>
 
@@ -332,16 +333,23 @@ What seemed unimaginable to traditional publishing houses became a verified engi
     </tr>
     <tr>
       <td><b><code>github-actions-ide</code></b></td>
-      <td align="center"><b>8</b></td>
+      <td align="center"><b>9</b></td>
       <td><code>GitHub Actions</code> <code>VS Code (.vsix)</code> <code>WebCrypto</code></td>
-      <td>5 Official <code>v1.0.0</code> Composite Actions + VS Code Extension + <code>elnemer-readme-architect</code> SVG Studio + 100-Tool Live Browser Workbench</td>
-      <td align="center"><img src="https://img.shields.io/badge/v3.0.0-Released-success?style=flat-square"/></td>
+      <td>5 Official <code>v1.0.0</code> Composite Actions + VS Code Extension + <code>elnemer-mcp-starter-kit</code> + <code>elnemer-readme-architect</code> + 150-Tool Live Browser Workbench (<code>v4.0.0</code>)</td>
+      <td align="center"><img src="https://img.shields.io/badge/v4.0.0-Released-success?style=flat-square"/></td>
     </tr>
     <tr>
       <td><b><code>mobile-edge-30</code></b></td>
       <td align="center"><b>30</b></td>
       <td><code>Dart 3 / Flutter</code> <code>TypeScript Edge</code></td>
       <td>Zero-Dependency Mobile &amp; Serverless Edge Modules: RTL Bidi Guard, Haversine Geofence, Offline Sync Queue, Sliding Rate Limiter, HMAC Webhook &amp; CSP Nonce Shield</td>
+      <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b><code>ai-mcp-agents-40</code></b></td>
+      <td align="center"><b>40</b></td>
+      <td><code>Python 3.12</code> <code>TypeScript ESM</code> <code>SQLite FTS5</code></td>
+      <td>Autonomous AI Agent, MCP Protocol &amp; RAG Primitives: Okapi BM25 + RRF Ranker, KV-Cache Prefix Linter, Prompt-Injection Firewall, Pass@k Evaluator, FTS5 Memory &amp; Unified <code>elnemer-dev v2.0.0</code> (52 Tools)</td>
       <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
     </tr>
   </tbody>
