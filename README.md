@@ -239,24 +239,34 @@ What seemed unimaginable to traditional publishing houses became a verified engi
   <a href="https://github.com/ElNeMeR70/gh-elnemer"><img src="https://img.shields.io/badge/GitHub%20CLI-gh--elnemer%20v1.0.0-181717?style=for-the-badge&logo=github&logoColor=white" alt="gh-elnemer"/></a>
   <a href="https://github.com/ElNeMeR70/elnemer-vscode-devtools/releases"><img src="https://img.shields.io/badge/VS%20Code%20Extension-v1.0.0%20(.vsix)-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Extension"/></a>
   <a href="https://github.com/ElNeMeR70/elnemer-chrome-devtools/releases"><img src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-EA4335?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-250%20Tools%20%E2%80%A2%20930%2B%20SEO%20Pages-0EA5E9?style=for-the-badge" alt="250 Live DevTools Studio"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-250%20Tools%20%E2%80%A2%201%2C336%20SEO%20Pages-0EA5E9?style=for-the-badge" alt="250 Live DevTools Studio"/></a>
   <a href="https://tools.elnemer-ai.com/dev/radar.php?domain=elnemer-ai.com"><img src="https://tools.elnemer-ai.com/dev/badge.php?domain=elnemer-ai.com&grade=A%2B" alt="ElNeMeR Security Radar A+"/></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/ElNeMeR70/elnemer-devtools"><img src="https://tools.elnemer-ai.com/dev/card.php?repo=ElNeMeR70/elnemer-devtools&theme=sky" alt="ElNeMeR DevTools SVG Card"/></a>
+  &nbsp;
+  <a href="https://github.com/ElNeMeR70/create-elnemer-stack"><img src="https://tools.elnemer-ai.com/dev/card.php?repo=ElNeMeR70/create-elnemer-stack&theme=emerald" alt="create-elnemer-stack SVG Card"/></a>
+</p>
+
 > **🇸🇦 بالعربية:**  
-> يُعد هذا الحساب من أضخم المنظومات الهندسية مفتوحة المصدر التي يمتلكها مطور فردي على مستوى العالم، بأكثر من **7,750 مستودعاً عاماً حياً** تغطي 15 حزمة تخصصية كبرى تم تصميمها وبناؤها واختبارها بـ 10 لغات برمجية أساسية (`Python`, `Rust`, `Go`, `TypeScript`, `C++`, `C#`, `Java`, `PHP`, `Dart`, `Bash`)، بالإضافة إلى منصة هندسية حية تضم `250` أداة مطورين و`930+` صفحة تقنية مفهرسة، واعتماد **21+ مساهمة مدمجة رسمياً على فروع `main` / `develop`** في أضخم مشاريع العالم مفتوحة المصدر.
+> يُعد هذا الحساب من أضخم المنظومات الهندسية مفتوحة المصدر التي يمتلكها مطور فردي على مستوى العالم، بأكثر من **7,750 مستودعاً عاماً حياً** تغطي 15 حزمة تخصصية كبرى تم تصميمها وبناؤها واختبارها بـ 10 لغات برمجية أساسية (`Python`, `Rust`, `Go`, `TypeScript`, `C++`, `C#`, `Java`, `PHP`, `Dart`, `Bash`)، بالإضافة إلى منصة هندسية حية (`v8.0.0`) تضم `250` أداة مطورين و`1,336` صفحة تقنية مفهرسة عبر `IndexNow`، واعتماد **22+ مساهمة مدمجة رسمياً على فروع `main` / `develop`** في أضخم مشاريع العالم مفتوحة المصدر.
 >
 > **🇬🇧 In English:**  
-> One of the world’s largest individual open-source engineering ecosystems, hosting **7,750+ live standalone public repositories** across 15 specialized mega-suites implemented and verified in 10 polyglot languages, a live `v7.0.0` Developer Mega-Platform (`250` client-side tools + `5` interactive engineering hubs + `930+` indexed bilingual SEO URLs), alongside **21+ merged &amp; co-authored architectural contributions** landed across multi-million-star global projects.
+> One of the world’s largest individual open-source engineering ecosystems, hosting **7,750+ live standalone public repositories** across 15 specialized mega-suites implemented and verified in 10 polyglot languages, a live `v8.0.0` Developer Mega-Platform (`250` client-side tools + `9` interactive engineering hubs + `1,336` IndexNow-pushed bilingual SEO URLs), alongside **22+ merged &amp; co-authored architectural contributions** landed across multi-million-star global projects.
 
-### 🚀 المنصات التفاعلية والمنتجات الهندسية الحية (`v7.0.0` Live Engineering Hubs)
+### 🚀 المنصات التفاعلية والمنتجات الهندسية الحية (`v8.0.0` Live Engineering Hubs)
 
 | المنتج الهندسي الحي / Live Engineering Product | الرابط الحي والمستودع / Live Portal &amp; SDK | الإمكانيات الهندسية والانتشار / Capabilities |
 | :--- | :--- | :--- |
+| **🩺 موسوعة تشخيص وإصلاح الأخطاء البرمجية (`200` خطأ + Stack Trace Matcher)**<br>*200 Developer &amp; Server Error Decoder &amp; Auto-Fix Hub* | [tools.elnemer-ai.com/dev/errors.php](https://tools.elnemer-ai.com/dev/errors.php) | تشخيص فوري وكود إصلاح جاهز لـ `200` خطأ شهير في `Nginx`, `Docker`, `Kubernetes`, `Next.js`, `Laravel`, `Prisma`, `PostgreSQL`, `Flutter` مع بيانات `FAQPage` مهيكلة. |
+| **💰 محاكي تكاليف الذكاء الاصطناعي والسحابة للشركات (`FinOps 2026`)**<br>*Enterprise LLM API &amp; Cloud Compute FinOps Cost Simulator* | [tools.elnemer-ai.com/dev/finops.php](https://tools.elnemer-ai.com/dev/finops.php) | مقارنة حية لتكلفة التوكنز والـ `Context Caching` بين `Gemini 2.5`, `GPT-4.1`, `o3`, `Claude 4`, `DeepSeek` وتكلفة الحوسبة السحابية مع تصدير تقرير ميزانية `CFO`. |
+| **🏗️ مصنع البنية التحتية الجاهزة (`12` Stacks + `npx create-elnemer-stack`)**<br>*Visual Docker Compose, DevContainer &amp; GitHub Actions Studio* | [tools.elnemer-ai.com/dev/stack-builder.php](https://tools.elnemer-ai.com/dev/stack-builder.php)<br>[`ElNeMeR70/create-elnemer-stack`](https://github.com/ElNeMeR70/create-elnemer-stack) | توليد فوري لملفات `Dockerfile`, `docker-compose.yml`, `.devcontainer.json`, و`ci.yml` لـ `12` إطار عمل حديث في المتصفح أو عبر `npx create-elnemer-stack`. |
+| **🪪 محرك بطاقات مشاريع GitHub الديناميكية (`Live SVG Repo Cards`)**<br>*Dynamic Cached GitHub Repository SVG Card Engine* | [card-studio.php](https://tools.elnemer-ai.com/dev/card-studio.php) · [card.php](https://tools.elnemer-ai.com/dev/card.php?repo=ElNeMeR70/elnemer-devtools) | توليد بطاقات `SVG` سريعة ومخزنة مؤقتاً بـ `4` ثيمات نهارية لتضمينها في ملفات `README.md` لأي مستودع على GitHub. |
 | **🛡️ رادار فحص أمان المواقع والـ DNS والـ SEO + شارة SVG**<br>*Live Security, DNS &amp; SEO Radar + Viral SVG Badge* | [tools.elnemer-ai.com/dev/radar.php](https://tools.elnemer-ai.com/dev/radar.php)<br>[`ElNeMeR70/elnemer-security-radar`](https://github.com/ElNeMeR70/elnemer-security-radar) | فحص فوري لترويسات الأمان (`HSTS`, `CSP`, `XFO`)، سجلات `SPF`/`DMARC`، وبطاقات `OpenGraph` مع توليد شارة `SVG` تفاعلية للمستودعات. |
 | **🤖 دليل قواعد وكلاء الذكاء الاصطناعي (`80` إطار عمل + `npx` CLI)**<br>*80-Stack AI Rules Hub (`.cursorrules` / `CLAUDE.md` / `AGENTS.md`)* | [tools.elnemer-ai.com/dev/ai-rules.php](https://tools.elnemer-ai.com/dev/ai-rules.php)<br>[`ElNeMeR70/elnemer-ai-rules`](https://github.com/ElNeMeR70/elnemer-ai-rules) | قوالب إنتاجية جاهزة لـ `80` تقنية (`Next.js 15`, `Flutter`, `Rust`, `Laravel 11`, `FastAPI`) مع أداة سطر أوامر `npx elnemer-ai-rules init <stack>`. |
 | **🎮 ساحة تحديات SQL وRegex والأمن السيبراني (`30` مستوى + شهادة SVG)**<br>*30-Level Interactive SQL, Regex &amp; Cyber Security Arena* | [tools.elnemer-ai.com/dev/arena.php](https://tools.elnemer-ai.com/dev/arena.php) | `30` تحدياً تفاعلياً في المتصفح لإصلاح ثغرات `SQLi`/`XSS`/`SSRF` وبناء استعلامات `SQL` وتعبيرات `Regex` مع إصدار شهادة `SVG` فورية باسم المهندس. |
-| **📚 موسوعة أوراق الغش والمقارنات المعمارية (`100` دليل SEO)**<br>*50 Copy-Paste Cheat Sheets + 50 "X vs Y" Architecture Guides* | [cheatsheets.php](https://tools.elnemer-ai.com/dev/cheatsheets.php) · [compare.php](https://tools.elnemer-ai.com/dev/compare.php) | `100` مرجع هندسي ثنائي اللغة قابل للنسخ الفوري ومفهرس بالكامل في `sitemap.php` (`930+` رابط SEO عربي/إنجليزي). |
+| **📚 موسوعة أوراق الغش والمقارنات المعمارية (`100` دليل SEO + `1,336` رابط)**<br>*50 Copy-Paste Cheat Sheets + 50 "X vs Y" Architecture Guides* | [cheatsheets.php](https://tools.elnemer-ai.com/dev/cheatsheets.php) · [compare.php](https://tools.elnemer-ai.com/dev/compare.php) | `100` مرجع هندسي ثنائي اللغة قابل للنسخ الفوري ومفهرس بالكامل في `sitemap.php` (`1,336` رابط SEO مفهرس عبر `IndexNow`). |
 | **📡 نبض الحالة العالمية للسحابة والذكاء الاصطناعي + 4 استوديوهات مرئية**<br>*Global Cloud/AI Status Pulse + SQL/API/MCP/README Studios* | [status.php](https://tools.elnemer-ai.com/dev/status.php) · [sql-studio.php](https://tools.elnemer-ai.com/dev/sql-studio.php) · [api-lab.php](https://tools.elnemer-ai.com/dev/api-lab.php) | رصد زمن الاستجابة الحي لـ `16` خدمة عالمية، ومختبر `SQLite WASM` في المتصفح، وباني خوادم `MCP`، واستوديو `OpenAPI/cURL`. |
 
 ### 📦 حزم الأدوات السيادية المستقلة (7,485+ Standalone Tools across 15 Mega-Suites)
@@ -443,6 +453,12 @@ What seemed unimaginable to traditional publishing houses became a verified engi
       <td align="center"><b>5,944 ⭐</b></td>
       <td><b>Merged on <code>master</code></b> (<a href="https://github.com/vimeo/psalm/pull/16005">#16005</a>) ✅</td>
       <td><b>Merged on <code>master</code></b> · Static Analyzer <code>array_splice()</code> List Return-Type Inference</td>
+    </tr>
+    <tr>
+      <td><b><code>Hexagon/croner</code></b></td>
+      <td align="center"><b>1,540+ ⭐</b></td>
+      <td><b>Merged on <code>main</code></b> (<a href="https://github.com/Hexagon/croner/pull/486">#486</a>) ✅</td>
+      <td><b>Merged on <code>main</code></b> · Universal JavaScript/TypeScript Cron Scheduler Precision &amp; Edge Handling</td>
     </tr>
     <tr>
       <td><b><code>storytold/photocraft</code></b></td>
