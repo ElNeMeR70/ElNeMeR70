@@ -230,16 +230,16 @@ What seemed unimaginable to traditional publishing houses became a verified engi
 
 ---
 
-## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,700+ أداة مستقلة | Global Open-Source Leadership (7,700+ Repositories)
+## 🌐 الصدارة العالمية في المصادر المفتوحة والـ 7,750+ أداة مستقلة | Global Open-Source Leadership (7,750+ Repositories)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C700%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,700+ Public Repos"/>
-  <img src="https://img.shields.io/badge/Mega--Suites-14%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="14 Mega-Suites"/>
+  <img src="https://img.shields.io/badge/Total%20Public%20Repos-7%2C750%2B%20Live-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="7,750+ Public Repos"/>
+  <img src="https://img.shields.io/badge/Mega--Suites-15%20Specialized%20Suites-0284C7?style=for-the-badge&logo=git&logoColor=white" alt="15 Mega-Suites"/>
   <img src="https://img.shields.io/badge/Polyglot%20Languages-10%20Core%20Languages-10B981?style=for-the-badge" alt="10 Polyglot Languages"/>
+  <a href="https://github.com/ElNeMeR70/gh-elnemer"><img src="https://img.shields.io/badge/GitHub%20CLI-gh--elnemer%20v1.0.0-181717?style=for-the-badge&logo=github&logoColor=white" alt="gh-elnemer"/></a>
   <a href="https://github.com/ElNeMeR70/elnemer-vscode-devtools/releases"><img src="https://img.shields.io/badge/VS%20Code%20Extension-v1.0.0%20(.vsix)-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Extension"/></a>
   <a href="https://github.com/ElNeMeR70/elnemer-chrome-devtools/releases"><img src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-EA4335?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-200%20Browser%20Tools-0EA5E9?style=for-the-badge" alt="200 Live DevTools Studio"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/api-lab.php"><img src="https://img.shields.io/badge/Polyglot%20API%20Lab-7%20Languages-F59E0B?style=for-the-badge" alt="Polyglot API Lab"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-250%20Browser%20Tools-0EA5E9?style=for-the-badge" alt="250 Live DevTools Studio"/></a>
 </p>
 
 > **🇸🇦 بالعربية:**  
@@ -333,10 +333,10 @@ What seemed unimaginable to traditional publishing houses became a verified engi
     </tr>
     <tr>
       <td><b><code>github-actions-ide</code></b></td>
-      <td align="center"><b>10</b></td>
-      <td><code>GitHub Actions</code> <code>VS Code (.vsix)</code> <code>Chrome MV3</code></td>
-      <td>5 Official <code>v1.0.0</code> Composite Actions + VS Code Extension + Chrome Manifest V3 Sidepanel + <code>elnemer-mcp-starter-kit</code> + <code>elnemer-readme-architect</code> + 200-Tool Live Studio (<code>v5.0.0</code>)</td>
-      <td align="center"><img src="https://img.shields.io/badge/v5.0.0-Released-success?style=flat-square"/></td>
+      <td align="center"><b>11</b></td>
+      <td><code>GitHub Actions</code> <code>gh CLI</code> <code>VS Code</code> <code>Chrome MV3</code></td>
+      <td>5 Official <code>v1.0.0</code> Composite Actions + <code>gh-elnemer</code> GitHub CLI Extension + VS Code Extension + Chrome MV3 + 250-Tool Live Studio (<code>v6.0.0</code>)</td>
+      <td align="center"><img src="https://img.shields.io/badge/v6.0.0-Released-success?style=flat-square"/></td>
     </tr>
     <tr>
       <td><b><code>mobile-edge-30</code></b></td>
@@ -357,6 +357,13 @@ What seemed unimaginable to traditional publishing houses became a verified engi
       <td align="center"><b>50</b></td>
       <td><code>Python 3.12</code> <code>TypeScript ESM</code> <code>WebCrypto</code></td>
       <td>DevSecOps, Cryptography &amp; FinTech Modules: SARIF 2.1.0 &amp; CycloneDX SBOM Builders, CVSS v3.1 Scorer, Double-Entry Minor-Unit Ledger, IBAN/Luhn, HKDF/TOTP &amp; AES-256-GCM</td>
+      <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
+    </tr>
+    <tr>
+      <td><b><code>data-cloud-50</code></b></td>
+      <td align="center"><b>50</b></td>
+      <td><code>Python 3.12</code> <code>TypeScript ESM</code> <code>W3C OTel</code></td>
+      <td>Distributed Systems, Data Engineering &amp; Cloud Infra: Consistent Hash Ring, HyperLogLog, CRDTs, WAL CRC32, Varint LEB128, Singleflight, DataLoader &amp; W3C TraceContext</td>
       <td align="center"><img src="https://img.shields.io/badge/100%25-Published-success?style=flat-square"/></td>
     </tr>
   </tbody>
@@ -407,6 +414,24 @@ What seemed unimaginable to traditional publishing houses became a verified engi
       <td align="center"><b>112,375 ⭐</b></td>
       <td><b>Merged on <code>main</code></b> (<a href="https://github.com/paperclipai/paperclip/pull/19936">#19936</a>) ✅ + Active PRs (13× Greptile 5/5)</td>
       <td><b>Merged on <code>main</code></b> · Adapter Slack Task Tools Allowlist, Heartbeat Gates &amp; Plugin Runtime</td>
+    </tr>
+    <tr>
+      <td><b><code>can1357/oh-my-pi</code></b></td>
+      <td align="center"><b>40,595 ⭐</b></td>
+      <td><b>Merged on <code>main</code></b> (<a href="https://github.com/can1357/oh-my-pi/pull/21936">#21936</a>) ✅</td>
+      <td><b>Merged on <code>main</code></b> · Cross-Provider Claude Thinking Replay &amp; Signing Endpoint Compatibility</td>
+    </tr>
+    <tr>
+      <td><b><code>Dolibarr/dolibarr</code></b></td>
+      <td align="center"><b>7,932 ⭐</b></td>
+      <td><b>Merged on <code>develop</code></b> (<a href="https://github.com/Dolibarr/dolibarr/pull/43996">#43996</a>) ✅</td>
+      <td><b>Merged on <code>develop</code></b> · Bank Accounts REST API Duplicate Validation &amp; HTTP 400 Safety</td>
+    </tr>
+    <tr>
+      <td><b><code>vimeo/psalm</code></b></td>
+      <td align="center"><b>5,944 ⭐</b></td>
+      <td><b>Merged on <code>master</code></b> (<a href="https://github.com/vimeo/psalm/pull/16005">#16005</a>) ✅</td>
+      <td><b>Merged on <code>master</code></b> · Static Analyzer <code>array_splice()</code> List Return-Type Inference</td>
     </tr>
     <tr>
       <td><b><code>storytold/photocraft</code></b></td>
