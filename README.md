@@ -239,26 +239,28 @@ What seemed unimaginable to traditional publishing houses became a verified engi
   <a href="https://github.com/ElNeMeR70/gh-elnemer"><img src="https://img.shields.io/badge/GitHub%20CLI-gh--elnemer%20v1.0.0-181717?style=for-the-badge&logo=github&logoColor=white" alt="gh-elnemer"/></a>
   <a href="https://github.com/ElNeMeR70/elnemer-vscode-devtools/releases"><img src="https://img.shields.io/badge/VS%20Code%20Extension-v1.0.0%20(.vsix)-7C3AED?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Extension"/></a>
   <a href="https://github.com/ElNeMeR70/elnemer-chrome-devtools/releases"><img src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-EA4335?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension"/></a>
-  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-250%20Tools%20%E2%80%A2%201%2C336%20SEO%20Pages-0EA5E9?style=for-the-badge" alt="250 Live DevTools Studio"/></a>
+  <a href="https://tools.elnemer-ai.com/dev/"><img src="https://img.shields.io/badge/Live%20DevTools%20Studio-300%20Tools%20%E2%80%A2%201%2C544%20SEO%20Pages-0EA5E9?style=for-the-badge" alt="300 Live DevTools Studio"/></a>
   <a href="https://tools.elnemer-ai.com/dev/radar.php?domain=elnemer-ai.com"><img src="https://tools.elnemer-ai.com/dev/badge.php?domain=elnemer-ai.com&grade=A%2B" alt="ElNeMeR Security Radar A+"/></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ElNeMeR70/elnemer-devtools"><img src="https://tools.elnemer-ai.com/dev/card.php?repo=ElNeMeR70/elnemer-devtools&theme=sky" alt="ElNeMeR DevTools SVG Card"/></a>
   &nbsp;
-  <a href="https://github.com/ElNeMeR70/create-elnemer-stack"><img src="https://tools.elnemer-ai.com/dev/card.php?repo=ElNeMeR70/create-elnemer-stack&theme=emerald" alt="create-elnemer-stack SVG Card"/></a>
+  <a href="https://github.com/ElNeMeR70/elnemer-zatca-fintech"><img src="https://tools.elnemer-ai.com/dev/card.php?repo=ElNeMeR70/elnemer-zatca-fintech&theme=emerald" alt="elnemer-zatca-fintech SVG Card"/></a>
 </p>
 
 > **🇸🇦 بالعربية:**  
-> يُعد هذا الحساب من أضخم المنظومات الهندسية مفتوحة المصدر التي يمتلكها مطور فردي على مستوى العالم، بأكثر من **7,750 مستودعاً عاماً حياً** تغطي 15 حزمة تخصصية كبرى تم تصميمها وبناؤها واختبارها بـ 10 لغات برمجية أساسية (`Python`, `Rust`, `Go`, `TypeScript`, `C++`, `C#`, `Java`, `PHP`, `Dart`, `Bash`)، بالإضافة إلى منصة هندسية حية (`v8.0.0`) تضم `250` أداة مطورين و`1,336` صفحة تقنية مفهرسة عبر `IndexNow`، واعتماد **22+ مساهمة مدمجة رسمياً على فروع `main` / `develop`** في أضخم مشاريع العالم مفتوحة المصدر.
+> يُعد هذا الحساب من أضخم المنظومات الهندسية مفتوحة المصدر التي يمتلكها مطور فردي على مستوى العالم، بأكثر من **7,750 مستودعاً عاماً حياً** تغطي 15 حزمة تخصصية كبرى تم تصميمها وبناؤها واختبارها بـ 10 لغات برمجية أساسية (`Python`, `Rust`, `Go`, `TypeScript`, `C++`, `C#`, `Java`, `PHP`, `Dart`, `Bash`)، بالإضافة إلى منصة هندسية حية (`v9.0.0`) تضم **`300` أداة مطورين** و`11` منصة تفاعلية و**`1,544` صفحة تقنية مفهرسة** عبر `IndexNow`، واعتماد **22+ مساهمة مدمجة رسمياً على فروع `main` / `develop`** في أضخم مشاريع العالم مفتوحة المصدر.
 >
 > **🇬🇧 In English:**  
-> One of the world’s largest individual open-source engineering ecosystems, hosting **7,750+ live standalone public repositories** across 15 specialized mega-suites implemented and verified in 10 polyglot languages, a live `v8.0.0` Developer Mega-Platform (`250` client-side tools + `9` interactive engineering hubs + `1,336` IndexNow-pushed bilingual SEO URLs), alongside **22+ merged &amp; co-authored architectural contributions** landed across multi-million-star global projects.
+> One of the world’s largest individual open-source engineering ecosystems, hosting **7,750+ live standalone public repositories** across 15 specialized mega-suites implemented and verified in 10 polyglot languages, a live `v9.0.0` Developer Mega-Platform (**`300` Node-verified client-side tools** + `11` interactive engineering hubs + **`1,544` IndexNow-pushed bilingual SEO URLs**), alongside **22+ merged &amp; co-authored architectural contributions** landed across multi-million-star global projects.
 
-### 🚀 المنصات التفاعلية والمنتجات الهندسية الحية (`v8.0.0` Live Engineering Hubs)
+### 🚀 المنصات التفاعلية والمنتجات الهندسية الحية (`v9.0.0` Live Engineering Hubs)
 
 | المنتج الهندسي الحي / Live Engineering Product | الرابط الحي والمستودع / Live Portal &amp; SDK | الإمكانيات الهندسية والانتشار / Capabilities |
 | :--- | :--- | :--- |
+| **🏛️ موسوعة تصميم الأنظمة الكبرى (`50` معمارية + مخطط `SVG` متجه)**<br>*50 Enterprise System Design &amp; Vector SVG Architecture Blueprints* | [tools.elnemer-ai.com/dev/system-design.php](https://tools.elnemer-ai.com/dev/system-design.php) | `50` معمارية إنتاجية للأنظمة المليونية (`100K RPS URL Shortener`, `ZATCA E-Invoicing`, `Multi-Tenant RAG`, `Double-Entry Ledger`) مع مخططات `SVG` رباعية الطبقات. |
+| **⚡ واجهة REST API المجانية للمطورين + حزمة الفوترة الإلكترونية `ZATCA`**<br>*Free Zero-Auth CORS Developer REST API &amp; ZATCA FinTech SDK* | [api-docs.php](https://tools.elnemer-ai.com/dev/api-docs.php) · [api.php](https://tools.elnemer-ai.com/dev/api.php)<br>[`ElNeMeR70/elnemer-zatca-fintech`](https://github.com/ElNeMeR70/elnemer-zatca-fintech) | نقاط نهاية `JSON` مجانية تدعم `CORS` لتوليد `UUIDv7`، باركود الفاتورة الإلكترونية `ZATCA TLV Base64`، فحص `IBAN Mod-97` لـ 24 دولة، وحساب الشبكات `CIDR`. |
 | **🩺 موسوعة تشخيص وإصلاح الأخطاء البرمجية (`200` خطأ + Stack Trace Matcher)**<br>*200 Developer &amp; Server Error Decoder &amp; Auto-Fix Hub* | [tools.elnemer-ai.com/dev/errors.php](https://tools.elnemer-ai.com/dev/errors.php) | تشخيص فوري وكود إصلاح جاهز لـ `200` خطأ شهير في `Nginx`, `Docker`, `Kubernetes`, `Next.js`, `Laravel`, `Prisma`, `PostgreSQL`, `Flutter` مع بيانات `FAQPage` مهيكلة. |
 | **💰 محاكي تكاليف الذكاء الاصطناعي والسحابة للشركات (`FinOps 2026`)**<br>*Enterprise LLM API &amp; Cloud Compute FinOps Cost Simulator* | [tools.elnemer-ai.com/dev/finops.php](https://tools.elnemer-ai.com/dev/finops.php) | مقارنة حية لتكلفة التوكنز والـ `Context Caching` بين `Gemini 2.5`, `GPT-4.1`, `o3`, `Claude 4`, `DeepSeek` وتكلفة الحوسبة السحابية مع تصدير تقرير ميزانية `CFO`. |
 | **🏗️ مصنع البنية التحتية الجاهزة (`12` Stacks + `npx create-elnemer-stack`)**<br>*Visual Docker Compose, DevContainer &amp; GitHub Actions Studio* | [tools.elnemer-ai.com/dev/stack-builder.php](https://tools.elnemer-ai.com/dev/stack-builder.php)<br>[`ElNeMeR70/create-elnemer-stack`](https://github.com/ElNeMeR70/create-elnemer-stack) | توليد فوري لملفات `Dockerfile`, `docker-compose.yml`, `.devcontainer.json`, و`ci.yml` لـ `12` إطار عمل حديث في المتصفح أو عبر `npx create-elnemer-stack`. |
